@@ -1,0 +1,227 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  align-items: center;
+  background-color: rgb(128, 68, 0);
+}
+.header .logo h1 {
+  color: #ffff;
+  font-size: 40px;
+}
+.header .navbar {
+  display: flex;
+  gap: 20px;
+}
+.header .navbar li {
+  list-style: none;
+}
+.header .navbar li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #ffff;
+}
+.heroSection {
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 200px;
+  background-image: url("./images/hero\ section.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  gap: 20px;
+}
+.heroSection h1 {
+  color: #ffff;
+  font-size: 60px;
+}
+.heroSection p {
+  color: #ffff;
+}
+.heroSection .btn {
+  display: flex;
+  gap: 10px;
+}
+.heroSection .btn button {
+  padding: 7px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #956443;
+  border: none;
+  color: #ffff;
+}
+.about {
+  display: flex;
+  align-items: center;
+  padding: 70px 40px;
+}
+.about .content {
+  width: 50%;
+}
+.about .content h1 {
+  color: rgb(128, 68, 0);
+}
+.about .content p {
+  font-size: 22px;
+  padding: 10px 0px 30px 0px;
+}
+.about .content button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #956443;
+  border: none;
+  color: #ffff;
+}
+.about .image {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 50%;
+}
+.about .image img {
+  width: 400px;
+  height: 400px;
+}
+.services {
+  background-color: #ffe0cb;
+  padding: 70px 40px;
+}
+.services .content {
+  text-align: center;
+}
+.services .content h1 {
+  color: rgb(128, 68, 0);
+}
+.services .content p {
+  font-size: 20px;
+}
+.services .cards {
+  display: flex;
+  padding: 40px 10px 20px 10px;
+  justify-content: space-between;
+}
+.services .cards .card {
+  width: 340px;
+  background-color: #ffff;
+  border-radius: 10px;
+  padding: 10px;
+}
+.services .cards .card .image {
+  width: 320px;
+  height: 240px;
+  display: flex;
+}
+.services .cards .card .image img {
+  width: 100%;
+  height: 100%;
+}
+.services .cards .card .content {
+  padding: 20px 0px;
+}
+
+.services .cards .card .content h3 {
+  color: rgb(128, 68, 0);
+  padding-bottom: 10px;
+}
+.services .cards .card .content p {
+  color: gray;
+}
+.services .cards .card .content button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #956443;
+  border: none;
+  color: #ffff;
+  margin-top: 20px;
+}
+.contact {
+  padding: 80px 0px;
+  display: flex;
+  justify-content: center;
+}
+.contact form {
+  display: flex;
+  width: 700px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 20px;
+}
+.contact form h1 {
+  text-align: center;
+  padding-bottom: 10px;
+  color: rgb(128, 68, 0);
+}
+.contact form label {
+  text-transform: uppercase;
+  padding: 10px 0px 2px 0px;
+}
+.contact form input {
+  padding: 4px;
+  color: black;
+}
+.contact form input:focus {
+  outline: none;
+}
+.contact form textarea {
+  height: 100px;
+  padding: 4px;
+}
+.contact form textarea:focus {
+  outline: none;
+}
+.contact form .sbtn {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #956443;
+  border: none;
+  color: #ffff;
+  margin-top: 20px;
+}
+.footer{
+    padding: 80px;
+    background-color: rgb(128, 68, 0);
+    display: flex;
+    justify-content: space-between;
+}
+.footer .social{
+    width: 400px;
+}
+.footer .social h1{
+    color: #ffff;
+    padding-bottom: 20px;
+}
+.footer .social p{
+    color: #ffff;
+    padding-bottom: 30px;
+}
+.footer .social .slinks{
+    color: #ffff;
+    font-size: 30px;
+    display: flex;
+    gap: 20px;
+}
+.footer .links li{
+    list-style: none;
+    padding-bottom: 10px;
+}
+.footer .links li h1{
+    color: #ffff;
+}
+
+.footer .links li {
+    font-size: 20px;
+    color: #ffe0cb;
+    cursor: pointer;
+}
